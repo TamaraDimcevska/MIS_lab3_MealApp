@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "391442544271",
+    "project_id": "mis-lab-recipes",
+    "storage_bucket": "mis-lab-recipes.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:391442544271:android:ffa43db2693ea22f8d62fa",
+        "android_client_info": {
+          "package_name": "com.example.mis_lab2_mealapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNyxaWier1VksXvas28JDU7g_kWZscstA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
